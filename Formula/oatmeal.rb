@@ -1,9 +1,9 @@
 class Oatmeal < Formula
   desc "Local meeting transcription CLI — record, transcribe, and search meetings from your terminal"
   homepage "https://github.com/st-imdev/oatmeal-meeting-notes"
-  url "https://github.com/st-imdev/oatmeal-meeting-notes/releases/download/v0.1.0/oatmeal-0.1.0-arm64-macos.tar.gz"
-  sha256 "871254fee8ca14572425916896be5cff32b74b3a56d04b3c2fa1074a4aad674a"
-  version "0.1.0"
+  url "https://github.com/st-imdev/oatmeal-meeting-notes/releases/download/v1.2/oatmeal-1.2-arm64-macos.tar.gz"
+  sha256 "1d22da2a1d8c7ad47a4a1aaad067054ccc9f32f5a3ef32c3c61e6279fca180b3"
+  version "1.2"
   license "MIT"
 
   depends_on :macos
